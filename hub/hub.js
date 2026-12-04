@@ -13,6 +13,20 @@
 
   var currentSlug = null;
 
+  // "Last updated" footer: value comes from hub/version.js (written by tools/stamp.sh).
+  (function () {
+    var el = document.getElementById('updated');
+    var raw = window.PETSIM_UPDATED;
+    var d = raw ? new Date(raw) : null;
+    if (!d || isNaN(d)) { el.textContent = 'Last updated: unknown'; return; }
+    el.textContent = 'Last updated: ' + d.toLocaleString('en-US', {
+      weekday: 'short', year: 'numeric', month: 'short', day: 'numeric',
+      hour: 'numeric', minute: '2-digit', second: '2-digit',
+      timeZone: 'America/New_York', timeZoneName: 'short'
+    });
+    el.title = raw;
+  })();
+
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];

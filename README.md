@@ -27,3 +27,9 @@ Most games load three.js from a CDN the first time, so they need an internet con
 1. Put the single-file build at `games/<slug>/index.html`.
 2. Add a screenshot at `games/<slug>/screenshot.png`. If it is missing, the hub shows a placeholder.
 3. Add an entry to `hub/games.js`.
+
+## Last updated stamp (required on every update)
+
+The hub shows a full "Last updated" timestamp at the bottom right of the page. It reads `hub/version.js`, which is generated.
+
+**Before every commit/push, run `sh tools/stamp.sh`** and commit the result. Every change to the repo needs a fresh stamp, including a new game, a screenshot, or a style tweak.
