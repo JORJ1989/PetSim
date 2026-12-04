@@ -5,3 +5,4 @@
 - UI must have square edges: no `border-radius` anywhere (user preference).
 - Each game needs `games/<slug>/screenshot.png` (one screenshot, shown at the bottom of its page) and an entry in `hub/games.js`.
 - Push to `main`.
+- Every game's `games/<slug>/index.html` must load `hub/version.js` and `hub/stamp-badge.js` before `</body>` so the game itself shows the "Last updated" timestamp (bottom right). Add this to any new game.

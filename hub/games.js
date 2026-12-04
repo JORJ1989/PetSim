@@ -3,6 +3,24 @@
 // games/<slug>/screenshot.png, then add an entry below.
 window.PETSIM_GAMES = [
   {
+    slug: 'critter-haven',
+    title: 'Critter Haven 3D',
+    developer: 'Jack Orville Rose Jr',
+    release: 'Release 1',
+    tagline: 'A hands-on 3D pet simulator with 394 breeds, built from code alone.',
+    tags: ['Pet Simulator', '3D', 'Animals', 'Mobile Friendly'],
+    about: [
+      'Critter Haven 3D is a self-contained 3D pet simulator that runs in any modern browser on desktop or phone. The 3D engine, fur shader, animal models, world and sounds are all generated in code, with no libraries or downloads.',
+      'It has 23 animal types and 394 breeds. Every care action is played out in 3D, including pouring kibble, bathing, brushing and nail clipping. Modes are Sandbox, Story (23 storylines), Vet Clinic, and Pet Parade, a Lemmings-style puzzle mode. There is also a pet store, a kitchen with 30 home-made recipes, 500 toys, 500 beds and 500 costumes.'
+    ],
+    facts: [
+      ['Animal types', '23'],
+      ['Breeds and species', '394'],
+      ['Engine', 'Custom WebGL2'],
+      ['Needs internet', 'No, works offline']
+    ]
+  },
+  {
     slug: 'petverse3d',
     title: 'PetVerse 3D',
     developer: 'Jack Orville Rose Jr',
