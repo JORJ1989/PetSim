@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetSim Hub</title>
+  <link rel="stylesheet" href="hub/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">PETSIM<span>HUB</span></div>
+    <input id="search" class="search" type="search" placeholder="search games" aria-label="Search games">
+    <div class="count" id="count"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="library" aria-label="Games">
+      <ul id="game-list" class="game-list"></ul>
+    </aside>
+
+    <main class="detail" id="detail" aria-live="polite"></main>
+  </div>
+
+  <script src="hub/games.js"></script>
+  <script src="hub/hub.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# PetSim
+
+A hub for the pet simulator games, styled like a game store. Pick a game to read about it, see its screenshot, and press Play to launch it.
+
+## Layout
+
+```
+index.html              the hub (open this first)
+hub/
+  games.js              game catalogue: title, description, facts, tags
+  hub.js                list, search, detail panel, launch
+  style.css             styles (square edges throughout)
+games/<slug>/
+  index.html            the playable single-file build
+  screenshot.png        the one screenshot shown on the hub
+  source/               the game's source tree
+```
+
+## Running it
+
+Open `index.html`, or serve the folder (`python3 -m http.server`) and go to `http://localhost:8000`.
+
+Most games load three.js from a CDN the first time, so they need an internet connection. Zoo Garden has no outside dependencies and works offline.
+
+## Adding a game
+
+1. Put the single-file build at `games/<slug>/index.html`.
+2. Add a screenshot at `games/<slug>/screenshot.png`. If it is missing, the hub shows a placeholder.
+3. Add an entry to `hub/games.js`.
