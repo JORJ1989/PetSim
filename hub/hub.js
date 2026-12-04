@@ -68,11 +68,6 @@
         '<div class="d-meta">' + esc(game.release) + ' · by <b>' + esc(game.developer) + '</b></div>' +
         '<div class="d-tagline">' + esc(game.tagline) + '</div>' +
 
-        '<figure class="shot" id="shot">' +
-          '<img src="games/' + esc(game.slug) + '/screenshot.png" alt="Screenshot of ' + esc(game.title) + '" ' +
-            'onerror="this.parentNode.classList.add(\'missing\')">' +
-          '<div class="shot-missing">Screenshot not added yet</div>' +
-        '</figure>' +
 
         '<div class="launch-row">' +
           '<a class="play" href="games/' + esc(game.slug) + '/index.html">Play</a>' +
@@ -87,6 +82,13 @@
 
         '<div class="section-title">Tags</div>' +
         '<div class="tags">' + tags + '</div>' +
+
+        '<div class="section-title">Screenshot</div>' +
+        '<figure class="shot" id="shot">' +
+          '<img src="games/' + esc(game.slug) + '/screenshot.png" alt="Screenshot of ' + esc(game.title) + '" ' +
+            'onerror="this.parentNode.classList.add(\'missing\')">' +
+          '<div class="shot-missing">Screenshot not added yet</div>' +
+        '</figure>' +
       '</div>';
   }
 
