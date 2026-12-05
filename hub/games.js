@@ -22,13 +22,13 @@ window.PETSIM_GAMES = [
   },
   {
     slug: 'critter-haven',
-    title: 'Critter Haven 3D',
+    title: 'Critter Haven',
     developer: 'Jack Orville Rose Jr',
     release: 'Release 1',
     tagline: 'A hands-on 3D pet simulator with 394 breeds, built from code alone.',
     tags: ['Pet Simulator', '3D', 'Animals', 'Mobile Friendly'],
     about: [
-      'Critter Haven 3D is a self-contained 3D pet simulator that runs in any modern browser on desktop or phone. The 3D engine, fur shader, animal models, world and sounds are all generated in code, with no libraries or downloads.',
+      'Critter Haven is a self-contained 3D pet simulator that runs in any modern browser on desktop or phone. The 3D engine, fur shader, animal models, world and sounds are all generated in code, with no libraries or downloads.',
       'It has 23 animal types and 394 breeds. Every care action is played out in 3D, including pouring kibble, bathing, brushing and nail clipping. Modes are Sandbox, Story (23 storylines), Vet Clinic, and Pet Parade, a Lemmings-style puzzle mode. There is also a pet store, a kitchen with 30 home-made recipes, 500 toys, 500 beds and 500 costumes.'
     ],
     facts: [
@@ -40,13 +40,13 @@ window.PETSIM_GAMES = [
   },
   {
     slug: 'petverse3d',
-    title: 'PetVerse 3D',
+    title: 'PetVerse',
     developer: 'Jack Orville Rose Jr',
     release: 'Release 1 (v1.0.0)',
     tagline: 'A browser pet simulator where every animal is generated in code.',
     tags: ['Pet Simulator', '3D', 'Animals', 'Mobile Friendly'],
     about: [
-      'PetVerse 3D is a pet simulator that runs in the browser. Every animal is generated in code, so there are no model files to download.',
+      'PetVerse is a pet simulator that runs in the browser. Every animal is generated in code, so there are no model files to download.',
       'The Release 1 build covers 28 species and 418 breeds in its encyclopedia. It includes zoom controls with an on-screen camera pad, a full mobile mode with touch controls, and a splash screen.'
     ],
     facts: [
@@ -130,13 +130,13 @@ window.PETSIM_GAMES = [
   },
   {
     slug: 'pawprint2026',
-    title: 'PawPrint 2026',
+    title: 'PawPrint',
     developer: 'Jack Orville Rose Jr',
     release: 'Official Release 1.0',
     tagline: 'A hands-on 3D virtual pet simulator for desktop and mobile.',
     tags: ['Pet Simulator', '3D', 'Exotic Animals', 'Mobile Friendly'],
     about: [
-      'PawPrint 2026 is a hands-on 3D virtual pet simulator with 427 animals across 30 species, from cats and dogs to primates, reptiles, farm animals and fish.',
+      'PawPrint is a hands-on 3D virtual pet simulator with 427 animals across 30 species, from cats and dogs to primates, reptiles, farm animals and fish.',
       'You can place bowls, pour water, throw balls, lure-train and cook. Modes include Story, Sandbox, Classic Care and Vet Mode, and there is an animal encyclopedia, achievements, minigames and a day and night cycle with weather and seasons. Progress saves automatically in your browser.'
     ],
     facts: [
