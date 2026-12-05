@@ -34,3 +34,5 @@ Most games load three.js from a CDN the first time, so they need an internet con
 The hub shows a full "Last updated" timestamp at the bottom right of the page. It reads `hub/version.js`, which is generated.
 
 **Before every commit/push, run `sh tools/stamp.sh`** and commit the result. Every change to the repo needs a fresh stamp, including a new game, a screenshot, or a style tweak.
+
+Games: Critter Haven 3D, PetVerse 3D, Zoo Garden, Hollow Paws, KEPT, Pocket Paws Island, PawPrint 2026, Night Keeper.
