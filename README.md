@@ -36,3 +36,5 @@ The hub shows a full "Last updated" timestamp at the bottom right of the page. I
 **Before every commit/push, run `sh tools/stamp.sh`** and commit the result. Every change to the repo needs a fresh stamp, including a new game, a screenshot, or a style tweak.
 
 Games: Critter Haven, PetVerse, Zoo Garden, Hollow Paws, KEPT, Pocket Paws Island, PawPrint, Night Keeper.
+
+Live site: https://jorj1989.github.io/PetSim/
