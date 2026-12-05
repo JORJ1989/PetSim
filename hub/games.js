@@ -3,6 +3,24 @@
 // games/<slug>/screenshot.png, then add an entry below.
 window.PETSIM_GAMES = [
   {
+    slug: 'nightkeeper',
+    title: 'Night Keeper',
+    developer: 'Jack Orville Rose Jr',
+    release: 'Release 1',
+    tagline: 'A first-person horror pet simulator: look after your animals through the night.',
+    tags: ['Pet Simulator', 'Horror', '3D', 'First Person', 'Mobile Friendly'],
+    about: [
+      'Night Keeper is a first-person horror pet simulator. You walk through a dark house, feed, comfort and care for your pets, and try to keep them (and yourself) safe as the night goes on. Every animal, fur coat, room and sound is generated in code, with no asset files.',
+      'There are 262 animals to adopt: 100 cat breeds, 100 dog breeds and 62 other kinds. Modes are Story (14 campaigns), Sandbox and Vet Mode, a night clinic where you diagnose cases. You can shop on the bedroom laptop and cook 24 home-made meals at the stove. Graphics presets run from Potato to Super Computer. Controls: WASD to move, Shift to run, mouse to look, E to interact, F for the flashlight, I for inventory. Touch controls are supported.'
+    ],
+    facts: [
+      ['Animals', '262 (100 cats, 100 dogs, 62 others)'],
+      ['Modes', 'Story, Sandbox, Vet Mode'],
+      ['Engine', 'three.js'],
+      ['Needs internet', 'First load (three.js)']
+    ]
+  },
+  {
     slug: 'critter-haven',
     title: 'Critter Haven 3D',
     developer: 'Jack Orville Rose Jr',
